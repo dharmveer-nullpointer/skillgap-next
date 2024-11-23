@@ -4,3 +4,11 @@
 /* ── RESET & BASE ── */
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background-color: #080E1A;
+  color: #CBD5E1;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
