@@ -32,3 +32,10 @@ h1,h2,h3,h4,h5,h6 { font-family: 'Bricolage Grotesque', serif; }
   background: radial-gradient(ellipse 80% 180px at 50% -40px, rgba(59,130,246,0.1) 0%, transparent 100%),
               rgba(8,14,26,1);
 }
+
+/* ── CARDS ── */
+.card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 12px;
+}
