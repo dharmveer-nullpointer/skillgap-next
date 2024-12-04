@@ -72,3 +72,5 @@ h1,h2,h3,h4,h5,h6 { font-family: 'Bricolage Grotesque', serif; }
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+.badge-blue  { background: rgba(59,130,246,0.12); color: #60A5FA; }
+.badge-green { background: rgba(16,185,129,0.12); color: #34D399; }
