@@ -76,3 +76,5 @@ h1,h2,h3,h4,h5,h6 { font-family: 'Bricolage Grotesque', serif; }
 .badge-green { background: rgba(16,185,129,0.12); color: #34D399; }
 .badge-amber { background: rgba(245,158,11,0.12); color: #FCD34D; }
 .badge-red   { background: rgba(239,68,68,0.12);  color: #FCA5A5; }
+.badge-violet{ background: rgba(167,139,250,0.12);color: #C4B5FD; }
+.badge-pink  { background: rgba(236,72,153,0.12); color: #F9A8D4; }
