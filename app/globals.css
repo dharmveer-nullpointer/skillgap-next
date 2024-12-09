@@ -78,3 +78,22 @@ h1,h2,h3,h4,h5,h6 { font-family: 'Bricolage Grotesque', serif; }
 .badge-red   { background: rgba(239,68,68,0.12);  color: #FCA5A5; }
 .badge-violet{ background: rgba(167,139,250,0.12);color: #C4B5FD; }
 .badge-pink  { background: rgba(236,72,153,0.12); color: #F9A8D4; }
+
+/* ── FORM INPUTS ── */
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255,255,255,0.04);
+  border: 1.5px solid rgba(255,255,255,0.09);
+  border-radius: 10px;
+  color: #E2E8F0;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.input:focus {
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.15);
+}
+.input::placeholder { color: #475569; }
