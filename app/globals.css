@@ -106,3 +106,14 @@ select.input {
   padding-right: 38px;
   color-scheme: dark;
 }
+select.input option {
+  background-color: #111827;
+  color: #E2E8F0;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+select.input option:hover,
+select.input option:checked {
+  background-color: #1E3A5F;
+  color: #93C5FD;
+}
