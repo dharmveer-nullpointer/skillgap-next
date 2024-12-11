@@ -134,3 +134,12 @@ select.input option:checked {
   transition: all 0.2s;
   white-space: nowrap;
 }
+.btn-primary {
+  background: linear-gradient(135deg, #3B82F6, #6D28D9);
+  color: white;
+  box-shadow: 0 4px 16px rgba(59,130,246,0.3);
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 28px rgba(59,130,246,0.4);
+}
