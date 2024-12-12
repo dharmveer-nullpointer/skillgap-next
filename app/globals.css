@@ -143,3 +143,13 @@ select.input option:checked {
   transform: translateY(-1px);
   box-shadow: 0 8px 28px rgba(59,130,246,0.4);
 }
+.btn-ghost {
+  background: rgba(255,255,255,0.04);
+  border: 1.5px solid rgba(255,255,255,0.09);
+  color: #94A3B8;
+}
+.btn-ghost:hover {
+  border-color: rgba(59,130,246,0.4);
+  color: #60A5FA;
+  background: rgba(59,130,246,0.06);
+}
