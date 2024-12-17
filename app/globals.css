@@ -202,3 +202,20 @@ select.input option:checked {
   color: #64748B;
   margin-bottom: 8px;
 }
+
+/* ── SKILL CHIP ── */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1.5px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+  color: #94A3B8;
+  transition: all 0.15s;
+}
+.chip:hover { border-color: rgba(59,130,246,0.4); color: #60A5FA; background: rgba(59,130,246,0.06); }
