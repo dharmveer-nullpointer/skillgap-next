@@ -219,3 +219,9 @@ select.input option:checked {
   transition: all 0.15s;
 }
 .chip:hover { border-color: rgba(59,130,246,0.4); color: #60A5FA; background: rgba(59,130,246,0.06); }
+.chip-active {
+  background: linear-gradient(135deg, rgba(59,130,246,0.2), rgba(109,40,217,0.2));
+  border-color: rgba(59,130,246,0.6);
+  color: #93C5FD;
+  font-weight: 600;
+}
