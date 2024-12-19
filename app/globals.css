@@ -225,3 +225,6 @@ select.input option:checked {
   color: #93C5FD;
   font-weight: 600;
 }
+
+/* ── STEP INDICATOR ── */
+.step-conn { flex: 1; height: 2px; background: rgba(255,255,255,0.07); }
