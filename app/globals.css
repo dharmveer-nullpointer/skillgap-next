@@ -228,3 +228,7 @@ select.input option:checked {
 
 /* ── STEP INDICATOR ── */
 .step-conn { flex: 1; height: 2px; background: rgba(255,255,255,0.07); }
+.step-conn.done { background: linear-gradient(90deg, #10B981, #059669); }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 5px; }
