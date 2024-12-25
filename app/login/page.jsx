@@ -39,7 +39,10 @@ export default function LoginPage() {
         </div>
 
         <form onSubmit={handle} className="card-gradient-border" style={{ padding: 36, display: 'flex', flexDirection: 'column', gap: 18 }}>
-          
+          <div>
+            <label className="label">Email</label>
+            <input className="input" type="email" value={email} onChange={e => setEmail(e.target.value)} required autoFocus placeholder="you@example.com"/>
+          </div>
           
           {error && (
             <div style={{ padding: '10px 14px', background: 'rgba(239,68,68,0.08)', border: '1px solid rgba(239,68,68,0.2)', borderRadius: 8, color: '#FCA5A5', fontSize: 13 }}>
