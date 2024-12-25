@@ -43,7 +43,10 @@ export default function LoginPage() {
             <label className="label">Email</label>
             <input className="input" type="email" value={email} onChange={e => setEmail(e.target.value)} required autoFocus placeholder="you@example.com"/>
           </div>
-          
+          <div>
+            <label className="label">Password</label>
+            <input className="input" type="password" value={pass} onChange={e => setPass(e.target.value)} required placeholder="••••••••"/>
+          </div>
           {error && (
             <div style={{ padding: '10px 14px', background: 'rgba(239,68,68,0.08)', border: '1px solid rgba(239,68,68,0.2)', borderRadius: 8, color: '#FCA5A5', fontSize: 13 }}>
               ⚠️ {error}
