@@ -26,7 +26,36 @@ export default function ProfilePage() {
       <div className="container" style={{ paddingTop: 40, paddingBottom: 80, maxWidth: 900 }}>
 
         {/* Profile card */}
-        
+        <div className="card-gradient-border" style={{ padding: 36, marginBottom: 24 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 20, marginBottom: 28, flexWrap: 'wrap' }}>
+            <div style={{
+              width: 64, height: 64, borderRadius: '50%', flexShrink: 0,
+              background: 'linear-gradient(135deg,#3B82F6,#6D28D9)',
+              display: 'flex', alignItems: 'center', justifyContent: 'center',
+              fontFamily: 'Bricolage Grotesque,serif', fontWeight: 900, fontSize: 26, color: '#fff',
+            }}>
+              {user.name.charAt(0).toUpperCase()}
+            </div>
+            <div>
+              <h2 style={{ fontSize: 22, fontWeight: 900, color: '#fff', marginBottom: 4 }}>{user.name}</h2>
+              <p style={{ color: '#475569', fontSize: 14 }}>{user.email}</p>
+            </div>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(200px,1fr))', gap: 12 }}>
+            {[
+              { label: 'Current Role',    value: user.currentRole   || '—',    color: '#fff' },
+              { label: 'Target Sector',   value: user.targetSector  || '—',    color: '#60A5FA' },
+              { label: 'Skills Tracked',  value: `${user.currentSkills?.length || 0}`, color: '#34D399' },
+              { label: 'Member Since',    value: new Date(user.createdAt).toLocaleDateString('en-IN'), color: '#C4B5FD' },
+            ].map(x => (
+              <div key={x.label} className="stat-card" style={{ textAlign: 'left' }}>
+                <div style={{ fontSize: 10, color: '#475569', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: 6 }}>{x.label}</div>
+                <div style={{ fontWeight: 700, color: x.color, fontSize: 15 }}>{x.value}</div>
+              </div>
+            ))}
+          </div>
+        </div>
 
         {/* Last analysis summary */}
         {lastAnalysis && (
