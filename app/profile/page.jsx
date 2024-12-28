@@ -93,7 +93,12 @@ export default function ProfilePage() {
         )}
 
         {/* Actions */}
-        
+        <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+          <Link href="/" className="btn btn-primary">Analyze My Gaps →</Link>
+          <Link href="/progress" className="btn btn-ghost">Track Progress</Link>
+          <Link href="/roadmap" className="btn btn-ghost">My Roadmap</Link>
+          <button onClick={logout} className="btn btn-danger">Logout</button>
+        </div>
       </div>
     </>
   );
