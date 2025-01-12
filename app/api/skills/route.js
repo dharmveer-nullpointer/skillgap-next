@@ -21,3 +21,15 @@ export async function GET(request) {
     return NextResponse.json({ success: false, error: err.message }, { status: 500 });
   }
 }
+
+export async function POST(request) {
+  try {
+    await connectDB();
+    const body = await request.json();
+    const skill = new Skill(body);
+    await skill.save();
+    return NextResponse.json({ success: true, data: skill }, { status: 201 });
+  } catch (err) {
+    return NextResponse.json({ success: false, error: err.message }, { status: 400 });
+  }
+}
