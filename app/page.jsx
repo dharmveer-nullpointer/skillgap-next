@@ -127,7 +127,10 @@ export default function HomePage() {
                   {SECTORS.map(s=><option key={s.value} value={s.value}>{s.label}</option>)}
                 </select>
               </div>
-              
+              <div>
+                <label className="label">Target Role</label>
+                <input className="input" type="text" value={role} onChange={e=>setRole(e.target.value)} placeholder="e.g. ML Engineer"/>
+              </div>
               
             </div>
 
