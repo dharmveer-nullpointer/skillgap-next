@@ -74,7 +74,13 @@ export default function HomePage() {
             <span style={{width:6,height:6,borderRadius:'50%',background:'#60A5FA',display:'inline-block'}}/>
             Skill Gap Analyzer
           </span>
-          
+          <h1 className="fade-up delay-1" style={{
+            fontSize:'clamp(2.2rem,4.5vw,3.8rem)', fontWeight:900,
+            lineHeight:1.0, letterSpacing:'-0.03em', color:'#fff', marginBottom:12,
+          }}>
+            Know Your Gaps.<br/>
+            <span className="gradient-text">Close Them Fast.</span>
+          </h1>
           <p className="fade-up delay-2" style={{fontSize:16, color:'#64748B', maxWidth:480, lineHeight:1.6}}>
             Select your target sector, tick the skills you already have, and get an instant personalized gap report.
           </p>
