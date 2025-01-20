@@ -131,7 +131,10 @@ export default function HomePage() {
                 <label className="label">Target Role</label>
                 <input className="input" type="text" value={role} onChange={e=>setRole(e.target.value)} placeholder="e.g. ML Engineer"/>
               </div>
-              
+              <div>
+                <label className="label">Education</label>
+                <input className="input" type="text" value={education} onChange={e=>setEducation(e.target.value)} placeholder="e.g. B.Tech CS"/>
+              </div>
             </div>
 
             {!sector && (
