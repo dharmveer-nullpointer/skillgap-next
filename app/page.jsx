@@ -146,7 +146,10 @@ export default function HomePage() {
 
             {sector && (
               <div style={{marginBottom:28}}>
-                
+                <div style={{display:'flex', justifyContent:'space-between', alignItems:'center', marginBottom:12, flexWrap:'wrap', gap:8}}>
+                  <label className="label" style={{margin:0}}>Tick the skills you already know</label>
+                  <span className="badge badge-blue">{selected.size} selected</span>
+                </div>
                 <div className="card" style={{padding:20, marginBottom:12}}>
                   <div style={{display:'flex', flexWrap:'wrap', gap:8}}>
                     {skillList.map(s=>(
