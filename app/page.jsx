@@ -193,7 +193,35 @@ export default function HomePage() {
         {results && a && (
           <div className="fade-up">
             {/* Score card */}
-            
+            <div className="card-gradient-border" style={{padding:'32px', marginBottom:24, display:'grid', gridTemplateColumns:'auto 1fr', gap:40, alignItems:'center'}}>
+              <ScoreRing score={a.readinessScore} size={160}/>
+              <div>
+                <span className={`badge ${a.readinessScore>=70?'badge-green':a.readinessScore>=40?'badge-amber':'badge-red'}`} style={{marginBottom:12}}>
+                  {a.verdict}
+                </span>
+                <h2 style={{fontSize:'clamp(1.5rem,2.5vw,2rem)',fontWeight:900,color:'#fff',marginBottom:8}}>
+                  {name ? `${name}'s Gap Report` : 'Your Gap Report'}
+                </h2>
+                <p style={{color:'#64748B', fontSize:14, lineHeight:1.6, maxWidth:480}}>
+                  You have <strong style={{color:'#34D399'}}>{a.strongSkills.length}</strong> of{' '}
+                  <strong style={{color:'#fff'}}>{a.totalRequiredSkills}</strong> required skills for{' '}
+                  <strong style={{color:'#60A5FA'}}>{sector}</strong>.{' '}
+                  <strong style={{color:'#FCA5A5'}}>{a.missingSkills.length}</strong> gap{a.missingSkills.length!==1?'s':''} to close.
+                </p>
+                <div style={{display:'grid', gridTemplateColumns:'repeat(3,1fr)', gap:12, marginTop:20}}>
+                  {[
+                    {n:a.strongSkills.length, label:'You Have', c:'#34D399'},
+                    {n:a.missingSkills.length,label:'To Learn', c:'#FCA5A5'},
+                    {n:a.totalRequiredSkills, label:'Required', c:'#60A5FA'},
+                  ].map(x=>(
+                    <div className="stat-card" key={x.label}>
+                      <div className="stat-num" style={{color:x.c}}>{x.n}</div>
+                      <div className="stat-label">{x.label}</div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
 
             {/* Skills breakdown */}
             <div style={{display:'grid', gridTemplateColumns:'repeat(auto-fit,minmax(280px,1fr))', gap:16, marginBottom:24}}>
