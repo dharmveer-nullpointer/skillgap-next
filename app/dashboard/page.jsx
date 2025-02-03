@@ -67,7 +67,18 @@ export default function DashboardPage() {
             <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(380px,1fr))',gap:24,marginBottom:32}}>
               <div className="card" style={{padding:24}}>
                 <h3 style={{fontWeight:700,color:'#fff',fontSize:15,marginBottom:20}}>Gap Score by Sector</h3>
-                
+                <Bar data={{
+                  labels: data.categoryGaps.map(c=>c._id),
+                  datasets:[{
+                    label:'Avg Gap Score',
+                    data: data.categoryGaps.map(c=>+(c.avgGap?.toFixed(1)||0)),
+                    backgroundColor:['rgba(59,130,246,0.6)','rgba(239,68,68,0.6)','rgba(16,185,129,0.6)','rgba(245,158,11,0.6)','rgba(167,139,250,0.6)','rgba(236,72,153,0.6)'],
+                    borderRadius:6,
+                  }]
+                }} options={{...chartDefaults, scales:{
+                  x:{ticks:{color:'#64748B',font:{family:'Inter'}},grid:{color:'rgba(255,255,255,0.04)'}},
+                  y:{ticks:{color:'#64748B',font:{family:'Inter'}},grid:{color:'rgba(255,255,255,0.04)'}},
+                }}}/>
               </div>
               <div className="card" style={{padding:24}}>
                 <h3 style={{fontWeight:700,color:'#fff',fontSize:15,marginBottom:20}}>Demand vs Supply</h3>
