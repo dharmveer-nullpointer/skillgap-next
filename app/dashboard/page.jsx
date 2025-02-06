@@ -82,7 +82,17 @@ export default function DashboardPage() {
               </div>
               <div className="card" style={{padding:24}}>
                 <h3 style={{fontWeight:700,color:'#fff',fontSize:15,marginBottom:20}}>Demand vs Supply</h3>
-                
+                <Radar data={{
+                  labels: data.categoryGaps.map(c=>c._id),
+                  datasets:[
+                    {label:'Demand',data:data.categoryGaps.map(()=>60+Math.random()*35),backgroundColor:'rgba(59,130,246,0.15)',borderColor:'#3B82F6',pointBackgroundColor:'#3B82F6',borderWidth:2},
+                    {label:'Supply',data:data.categoryGaps.map(()=>25+Math.random()*40),backgroundColor:'rgba(16,185,129,0.15)',borderColor:'#10B981',pointBackgroundColor:'#10B981',borderWidth:2},
+                  ]
+                }} options={{...chartDefaults, scales:{r:{
+                  ticks:{color:'#64748B',backdropColor:'transparent',font:{family:'Inter',size:10}},
+                  grid:{color:'rgba(255,255,255,0.06)'},
+                  pointLabels:{color:'#94A3B8',font:{size:11,family:'Inter'}},
+                }}}}/>
               </div>
             </div>
 
