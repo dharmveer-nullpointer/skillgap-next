@@ -27,7 +27,9 @@ export default function TrendsPage() {
       </div>
 
       <div className="container" style={{paddingTop:40,paddingBottom:80}}>
-        
+        <select className="input" style={{maxWidth:260,marginBottom:36}} value={sector} onChange={e=>setSector(e.target.value)}>
+          {['AI/ML','Cybersecurity','Data Science','Green Energy','Cloud','Web Dev'].map(s=><option key={s} value={s}>{s}</option>)}
+        </select>
 
         {loading ? <LoadingSpinner text="Loading trends…"/> : data ? (
           <>
