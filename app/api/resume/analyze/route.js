@@ -16,3 +16,17 @@ function extractSkillsFromText(text) {
   });
   return [...new Set(found)];
 }
+
+function categorizeSkills(skills) {
+  const result = {};
+  skills.forEach(skill => {
+    for (const [cat, catSkills] of Object.entries(SKILL_CATEGORIES)) {
+      if (catSkills.some(s => s.toLowerCase() === skill.toLowerCase())) {
+        if (!result[cat]) result[cat] = [];
+        result[cat].push(skill);
+        break;
+      }
+    }
+  });
+  return result;
+}
