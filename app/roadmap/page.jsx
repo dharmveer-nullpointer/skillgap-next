@@ -37,7 +37,9 @@ function RoadmapContent() {
       </div>
 
       <div className="container" style={{paddingTop:40,paddingBottom:80}}>
-        
+        <select className="input" style={{maxWidth:260,marginBottom:40}} value={sector} onChange={e=>setSector(e.target.value)}>
+          {['AI/ML','Cybersecurity','Data Science','Green Energy','Cloud'].map(s=><option key={s} value={s}>{s}</option>)}
+        </select>
 
         {loading ? <LoadingSpinner text="Loading roadmap…"/> : roadmap ? (
           <div style={{maxWidth:860}}>
