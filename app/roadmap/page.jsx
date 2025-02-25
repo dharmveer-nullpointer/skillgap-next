@@ -44,7 +44,22 @@ function RoadmapContent() {
         {loading ? <LoadingSpinner text="Loading roadmap…"/> : roadmap ? (
           <div style={{maxWidth:860}}>
             {/* Header card */}
-            
+            <div className="card-gradient-border" style={{padding:28,marginBottom:40}}>
+              <h2 style={{fontSize:'clamp(1.4rem,2.5vw,2rem)',fontWeight:900,color:'#fff',marginBottom:12}}>{roadmap.skillName}</h2>
+              <div style={{display:'flex',flexWrap:'wrap',gap:16,color:'#64748B',fontSize:14,marginBottom:14}}>
+                <span>📅 {roadmap.totalWeeks} weeks</span>
+                <span>📊 {roadmap.difficulty}</span>
+                <span>💼 {(roadmap.outcomeJobs||[]).join(' · ')}</span>
+              </div>
+              {roadmap.prerequisites?.length > 0 && (
+                <div style={{display:'flex',flexWrap:'wrap',gap:8,alignItems:'center'}}>
+                  <span style={{fontSize:12,color:'#475569',fontWeight:600}}>Prerequisites:</span>
+                  {roadmap.prerequisites.map(p=>(
+                    <span key={p} style={{fontSize:12,padding:'3px 12px',background:'rgba(255,255,255,0.04)',border:'1px solid rgba(255,255,255,0.08)',borderRadius:100,color:'#94A3B8'}}>{p}</span>
+                  ))}
+                </div>
+              )}
+            </div>
 
             {/* Timeline */}
             <div style={{position:'relative',paddingLeft:36}}>
