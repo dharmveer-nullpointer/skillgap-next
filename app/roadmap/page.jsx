@@ -115,3 +115,11 @@ function RoadmapContent() {
     </>
   );
 }
+
+export default function RoadmapPage() {
+  return (
+    <Suspense fallback={<div style={{padding:80,display:'flex',justifyContent:'center'}}><LoadingSpinner text="Loading…"/></div>}>
+      <RoadmapContent/>
+    </Suspense>
+  );
+}
