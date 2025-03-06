@@ -46,7 +46,9 @@ export default function ProgressPage() {
       </div>
 
       <div className="container" style={{paddingTop:40,paddingBottom:80}}>
-        
+        <select className="input" style={{maxWidth:260,marginBottom:32}} value={skill} onChange={e=>setSkill(e.target.value)}>
+          {SKILLS.map(s=><option key={s} value={s}>{s}</option>)}
+        </select>
 
         {loading ? <LoadingSpinner text="Loading progress…"/> : progress ? (
           <>
