@@ -53,7 +53,20 @@ export default function ProgressPage() {
         {loading ? <LoadingSpinner text="Loading progress…"/> : progress ? (
           <>
             {/* Progress overview */}
-            
+            <div className="card-gradient-border" style={{padding:28,marginBottom:32}}>
+              <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',marginBottom:16,flexWrap:'wrap',gap:12}}>
+                <div>
+                  <h2 style={{fontSize:'clamp(1.2rem,2vw,1.6rem)',fontWeight:900,color:'#fff',marginBottom:4}}>{progress.skillName}</h2>
+                  <p style={{fontSize:13,color:'#475569'}}>{progress.sector} · {progress.completedTopics} of {progress.totalTopics} subtopics completed</p>
+                </div>
+                <div style={{fontFamily:'Bricolage Grotesque,serif',fontSize:48,fontWeight:900,color:barColor,lineHeight:1}}>
+                  {pct}%
+                </div>
+              </div>
+              <div style={{width:'100%',height:10,background:'rgba(255,255,255,0.06)',borderRadius:100,overflow:'hidden'}}>
+                <div style={{width:`${pct}%`,height:'100%',background:`linear-gradient(90deg,${barColor},${barColor}bb)`,borderRadius:100,transition:'width 0.8s ease'}}/>
+              </div>
+            </div>
 
             {/* Topic list */}
             <div style={{display:'grid',gap:16}}>
